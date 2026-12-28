@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cafe customer offers proposal</title>
+<meta name="claude:search" content="A business proposal page for cafe and restaurant owners, in red and white. It explains a table QR sign-up that leads to WhatsApp offers on birthdays and festivals, compares a one-time plan with a monthly plan, and lets the owner try editing an offer and work out how many extra visits cover the cost. Also known as a sales pitch, pricing page or brochure.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Rozha+One&display=swap">
+<style>
+:root{color-scheme:light;--red:#c8102e;--deep:#4a0610;--pale:#fdecee;--line:#f0b9c1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--deep);font:17px/1.55 Mukta,system-ui,sans-serif;overflow-x:clip}
+section,footer{padding:clamp(44px,6vw,84px) max(16px,5vw,calc((100% - 1160px)/2))}
+h1,h2,.price,.big{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,60px)}h2{font-size:clamp(30px,3.8vw,44px);margin-bottom:28px;max-width:22ch}
+h3{font-size:20px;line-height:1.3;margin:0 0 4px}
+p{margin:0 0 12px;max-width:62ch}
+a{color:inherit}
+.red{background:var(--red);color:#fff}.pale{background:var(--pale)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:center}
+.hero{padding-block:0;overflow:clip}
+.hero>div{padding-block:clamp(36px,5vw,72px)}
+.hero p{font-size:20px;margin:20px 0 26px}
+.hero svg{overflow:visible;display:block;width:100%;align-self:end}
+.btn{display:inline-block;background:#fff;color:var(--red);font-weight:700;text-decoration:none;padding:12px 24px;border-radius:6px}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}.red :focus-visible{outline-color:#fff}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+ol li{border-top:3px solid var(--red);padding-top:14px}ol p,.facts p{margin:0}
+label,legend{display:block;font-weight:700;margin-bottom:6px;padding:0}
+fieldset{border:0;margin:0 0 20px;padding:0}
+.field{margin-bottom:20px}
+input[type=text],input[type=number],textarea{width:100%;font:inherit;color:inherit;background:#fff;border:1.5px solid var(--red);border-radius:6px;padding:10px 12px;min-height:46px}
+textarea{resize:vertical;min-height:118px;display:block}
+input[type=range]{width:100%;accent-color:var(--red);height:44px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;font-weight:600;cursor:pointer}
+.chips span{display:block;padding:9px 16px;border:1.5px solid var(--red);border-radius:6px;background:#fff;color:var(--red)}
+.chips input{position:absolute;opacity:0}
+.chips input:checked+span{background:var(--red);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--deep);outline-offset:2px}
+.small{font-size:15px;margin:8px 0 0}
+.phone{width:min(100%,340px);margin:auto;border:10px solid var(--deep);border-radius:36px;overflow:hidden;background:var(--pale);min-height:500px;display:flex;flex-direction:column}
+.phone header{background:var(--red);color:#fff;padding:16px;font-weight:700;overflow-wrap:anywhere}
+.phone header small{display:block;font-weight:400;font-size:14px}
+.bub{background:#fff;margin:22px 32px 0 14px;padding:12px 14px;border-radius:0 12px 12px 12px;box-shadow:0 1px 2px #4a061033;white-space:pre-wrap;overflow-wrap:anywhere}
+.code{margin:10px 32px 0 14px;border:2px dashed var(--red);border-radius:8px;background:#fff;padding:10px 14px;text-align:center}
+.code b{display:block;font-size:22px;color:var(--red);line-height:1.2}
+.incl{columns:2;column-gap:48px;padding-left:20px;margin:0 0 36px}.incl li{break-inside:avoid;margin-bottom:8px}
+li::marker{color:var(--red)}.dark li::marker{color:#fff}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.plan{padding:clamp(22px,3vw,38px);border:2px solid var(--red);border-radius:10px}
+.plan h3{font-size:24px}.price{font-size:clamp(40px,5vw,58px)}.per{font-size:18px;font-weight:600;margin:4px 0 16px}
+.plan ul{padding-left:20px;margin:16px 0 0}.plan li{margin-bottom:9px}
+.dark{background:var(--red);color:#fff}
+.calc input{border:0;color:var(--deep);max-width:220px;font-size:22px;font-weight:700}
+.big{font-size:clamp(76px,11vw,140px)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,72px)}
+@media(max-width:760px){.two,.plans,.facts{grid-template-columns:minmax(0,1fr)}ol{grid-template-columns:repeat(2,minmax(0,1fr))}.hero.two{gap:0}.hero>div{padding-bottom:12px}.hero svg{max-width:460px;margin:auto}.incl{columns:1}}
+@media(max-width:460px){ol{grid-template-columns:minmax(0,1fr);gap:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}section{break-inside:avoid;padding-block:28px}}
+</style></head><body>
+
+<section class="red hero two">
+<div><h1>Give your customers a reason to come back</h1>
+<p>They scan a QR code on the table once. After that, they get your WhatsApp offer on their birthday, Holi, Deepawali, Christmas and New Year.</p>
+<a class="btn" href="#plans">See the two plans</a></div>
+<svg viewBox="0 0 560 500" role="img" aria-label="A cafe table with a QR sign-up card and a cup of chai">
+<circle cx="300" cy="235" r="215" fill="#a80c25"/>
+<path d="M0 408h2000v92H0z" fill="#fff"/><path d="M0 408h2000v14H0z" fill="#f0b9c1"/>
+<path d="M128 442h262l34 16H150z" fill="#f0b9c1"/>
+<path d="M352 92l48 350h-52L322 92z" fill="#f0b9c1"/>
+<path d="M132 92h220v350H112z" fill="#fff" transform="translate(-6)"/>
+<text id="tent" x="230" y="134" text-anchor="middle" font-family="Rozha One,Georgia,serif" font-size="25" fill="#4a0610">Your Cafe</text>
+<g id="qr" fill="#4a0610" transform="translate(155 156)"></g>
+<text x="229" y="348" text-anchor="middle" font-family="Mukta,sans-serif" font-weight="700" font-size="21" fill="#c8102e">Scan and save on</text>
+<text x="229" y="374" text-anchor="middle" font-family="Mukta,sans-serif" font-weight="700" font-size="21" fill="#c8102e">today’s bill</text>
+<text x="228" y="412" text-anchor="middle" font-family="Mukta,sans-serif" font-size="14" fill="#4a0610">Sample card</text>
+<ellipse cx="478" cy="462" rx="76" ry="13" fill="#f0b9c1"/><ellipse cx="474" cy="454" rx="68" ry="12" fill="#c8102e"/>
+<path d="M522 372c42-8 42 52-10 50" fill="none" stroke="#fdecee" stroke-width="11"/>
+<path d="M420 352h108c0 58-14 98-36 98h-36c-22 0-36-40-36-98z" fill="#fdecee"/>
+<path d="M498 352h30c0 58-14 98-36 98h-14c14-20 20-58 20-98z" fill="#f0b9c1"/>
+<ellipse cx="474" cy="352" rx="54" ry="11" fill="#fff"/><ellipse cx="474" cy="353" rx="45" ry="7" fill="#4a0610"/>
+<path d="M458 330c-16-22 14-32 0-58M488 330c-16-22 14-32 0-58" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+</svg></section>
+
+<section><h2>How it works in your shop</h2>
+<ol><li><h3>Customer scans</h3><p>A QR card sits on each table. It opens a short form on their phone, with no app to install.</p></li>
+<li><h3>They join your list</h3><p>They enter name, phone number and date of birth, and agree to get offers. You give a small discount on that day’s bill.</p></li>
+<li><h3>Your offer reaches them</h3><p>On their birthday and on festivals, they get your message on WhatsApp with a coupon code.</p></li>
+<li><h3>You see who returned</h3><p>Your staff mark the coupon as used. Your dashboard counts coupons used and repeat customers.</p></li></ol></section>
+
+<section class="pale"><h2>You decide what every offer says</h2>
+<div class="two"><div>
+<div class="field"><label for="shop">Your shop’s name</label><input type="text" id="shop" maxlength="24" autocomplete="off"></div>
+<fieldset><legend>Occasion</legend><div class="chips" id="occ"></div></fieldset>
+<div class="field"><label for="disc">Discount: <span id="dv"></span>%</label><input type="range" id="disc" min="5" max="50" step="5"></div>
+<label for="msg">Message</label><textarea id="msg" maxlength="400"></textarea>
+<p class="small">Try it: the phone changes as you type. {name}, {shop} and {discount} fill in on their own.</p></div>
+<div><div class="phone"><header><span id="ph"></span><small>WhatsApp message</small></header><div class="bub" id="out" aria-live="polite"></div><div class="code">Show this code at the counter<b id="cd"></b></div></div>
+<p class="small" style="text-align:center;margin-inline:auto">Example for a customer named Priya. Nothing is sent from this page.</p></div></div></section>
+
+<section id="plans"><h2>Pay once, or let it run on its own</h2>
+<h3>Both plans include</h3>
+<ul class="incl"><li>QR sign-up for your tables</li><li>Your customer list in one place</li><li>Birthday and festival offers</li><li>Coupons and a repeat customer count</li><li>A dashboard to change messages and discounts</li><li>Setup for your shop</li></ul>
+<div class="plans">
+<div class="plan"><h3>Basic</h3><div class="price">₹5,000</div><p class="per">one time</p><p><b>You send each offer with a tap.</b> The dashboard shows whose birthday it is. Tap Send, and WhatsApp opens with the message already written.</p>
+<ul><li>No monthly fee and no message charges</li><li>Change your wording at any time</li><li>Support for the first 30 days</li><li>First year online included, then ₹999 a year</li></ul></div>
+<div class="plan dark"><h3>Pro</h3><div class="price">₹3,000</div><p class="per">a month, plus ₹5,000 one-time setup</p><p><b>Offers go out automatically.</b> The system checks for birthdays and festivals every morning and sends your offers for you.</p>
+<ul><li>500 messages a month included, then ₹1.50 for each extra one</li><li>New wording is approved by WhatsApp before it is used</li><li>Support for as long as you subscribe</li><li>A results report every month</li></ul></div></div>
+<p style="margin-top:22px">Basic suits a shorter customer list. Pro saves the most time at festivals, when everyone on your list gets an offer.</p></section>
+
+<section class="red calc"><div class="two"><div><h2>How many extra visits cover the cost?</h2>
+<label for="profit">Your profit from one visit, in ₹</label><input type="number" id="profit" min="1" max="100000" inputmode="numeric">
+<p class="small">Use what is left from an average bill after your costs and the discount.</p></div>
+<div aria-live="polite"><div class="big" id="vis"></div><p style="font-size:20px"><b id="vt"></b></p><p id="vs"></p></div></div>
+<p class="small">This is only a calculation. Your results will depend on your customers and your offers.</p></section>
+
+<section><h2>What to know before you start</h2><div class="facts">
+<div><h3>You can keep your WhatsApp Business number</h3><p>Customers get offers from the number they already know. On Pro, we first check that your number can be connected. You can then keep chatting in the app.</p></div>
+<div><h3>Your customer list belongs to you</h3><p>It is used only for your shop and is not shared with other shops.</p></div>
+<div><h3>Only customers who agree get offers</h3><p>The form asks for permission, and anyone can ask to stop.</p></div>
+<div><h3>Large lists may take a few days on Pro</h3><p>WhatsApp limits a new account to 250 people in 24 hours. The limit can rise to 2,000 once your business is verified. It may also not deliver every offer.</p></div>
+<div><h3>Two changes in the app on Pro</h3><p>You can’t create new broadcast lists. You also need to use WhatsApp on your phone regularly, because about 14 days without use can break the connection.</p></div>
+<div><h3>You can start small</h3><p>Begin with Basic and move to Pro when sending by hand takes too long.</p></div></div></section>
+
+<footer class="red"><h2 style="margin-bottom:14px">To begin, choose a plan and your first offer</h2>
+<p style="font-size:20px">We need your shop’s name, your WhatsApp Business number, the number of tables and the discount you want to give for signing up.</p>
+<p id="contact" style="font-size:20px;font-weight:700"></p></footer>
+
+<script>{
+// Your details: fill these in and they appear at the bottom of the page.
+const CONTACT={name:'',phone:''};
+const $=i=>document.getElementById(i);
+const OCC={
+Birthday:['BDAY','Happy birthday, {name}! Celebrate with us at {shop} and enjoy {discount}% off your bill this week.'],
+Holi:['HOLI','Happy Holi, {name}! Bring your family to {shop} and enjoy {discount}% off your bill.'],
+Deepawali:['DIWALI','Happy Deepawali, {name}! Celebrate with {discount}% off your bill at {shop}.'],
+Christmas:['XMAS','Merry Christmas, {name}! Join us at {shop} for {discount}% off your bill.'],
+'New Year':['NEWYEAR','Happy New Year, {name}! Start it at {shop} with {discount}% off your bill.']};
+const start=d=>{
+const s={shop:'Your Cafe',occ:'Birthday',profit:'200',...d,disc:{...d?.disc},msg:{...d?.msg}};
+window.claude?.hot?.snapshot(()=>s);
+const disc=()=>s.disc[s.occ]??20,msg=()=>s.msg[s.occ]??OCC[s.occ][1];
+const show=()=>{
+ const shop=s.shop.trim()||'Your Cafe',v={name:'Priya',shop,discount:disc()};
+ $('dv').textContent=disc();$('ph').textContent=shop;
+ $('tent').textContent=shop;$('tent').setAttribute('font-size',Math.min(25,360/shop.length));
+ $('out').textContent=msg().replace(/\{(name|shop|discount)\}/g,(_,k)=>v[k]);
+ $('cd').textContent=OCC[s.occ][0]+'-4821';
+ const p=Number(s.profit),ok=p>0,n=x=>Math.ceil(x/p).toLocaleString('en-IN');
+ $('vis').textContent=ok?n(3000):'–';
+ $('vt').textContent=ok?`extra ${n(3000)==='1'?'visit':'visits'} a month cover Pro’s ₹3,000 fee`:'Enter your profit from one visit';
+ $('vs').textContent=ok?`The ₹5,000 setup, on either plan, is covered by ${n(5000)} more ${n(5000)==='1'?'visit':'visits'}, one time.`:'';
+};
+const load=()=>{$('disc').value=disc();$('msg').value=msg();show()};
+$('occ').innerHTML=Object.keys(OCC).map((o,i)=>`<label><input type="radio" name="occ" id="occ${i}" value="${o}"${o===s.occ?' checked':''}><span>${o}</span></label>`).join('');
+$('occ').onchange=e=>{s.occ=e.target.value;load()};
+$('shop').value=s.shop;$('profit').value=s.profit;
+$('shop').oninput=e=>{s.shop=e.target.value;show()};
+$('profit').oninput=e=>{s.profit=e.target.value;show()};
+$('disc').oninput=e=>{s.disc[s.occ]=+e.target.value;show()};
+$('msg').oninput=e=>{s.msg[s.occ]=e.target.value;show()};
+load()};
+// Decorative QR pattern: not a working code
+let q='';const N=21,c=7,f=(x,y)=>{q+=`<path fill-rule="evenodd" d="M${x*c} ${y*c}h49v49h-49zm7 7v35h35v-35zm7 7h21v21h-21z"/>`};
+f(0,0);f(14,0);f(0,14);
+for(let y=0;y<N;y++)for(let x=0;x<N;x++)if(!((x<8&&(y<8||y>12))||(x>12&&y<8))&&(x*7+y*11+x*y*3+(x^y))%5<2)q+=`<rect x="${x*c}" y="${y*c}" width="7.2" height="7.2"/>`;
+$('qr').innerHTML=q;
+$('contact').textContent=[CONTACT.name,CONTACT.phone].filter(Boolean).join(', ');$('contact').hidden=!$('contact').textContent;
+const h=window.claude?.hot;h?.ready?h.ready(start):start(h?.data??{});
+}</script></body></html>
